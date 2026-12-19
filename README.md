@@ -3,9 +3,6 @@
   <img alt="laravel-taxonomies" src="art/laravel-taxonomies-banner-light.png">
 </picture>
 
-# Laravel Taxonomies
-> A package for creating taxonomies and terms to categorise Eloquent models
-
 [![Latest Stable Version](https://poser.pugx.org/myerscode/laravel-taxonomies/v/stable)](https://packagist.org/packages/myerscode/laravel-taxonomies)
 [![Total Downloads](https://poser.pugx.org/myerscode/laravel-taxonomies/downloads)](https://packagist.org/packages/myerscode/laravel-taxonomies)
 [![PHP Version Require](http://poser.pugx.org/myerscode/laravel-taxonomies/require/php)](https://packagist.org/packages/myerscode/laravel-taxonomies)
