@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/laravel-taxonomies-banner-dark.png">
+  <img alt="laravel-taxonomies" src="art/laravel-taxonomies-banner-light.png">
+</picture>
+
 # Laravel Taxonomies
 > A package for creating taxonomies and terms to categorise Eloquent models
 
